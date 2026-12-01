@@ -2,8 +2,8 @@
 Your project's description...
 
 ## Environments
-- Preview: https://main--{repo}--{owner}.aem.page/
-- Live: https://main--{repo}--{owner}.aem.live/
+- Preview: https://main--aem-tag-picker--siddhant-axeno.aem.page/
+- Live: https://main--aem-tag-picker--siddhant-axeno.aem.live/
 
 ## Documentation
 
