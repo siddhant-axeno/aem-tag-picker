@@ -1,0 +1,51 @@
+.tag-test {
+  display: grid;
+  gap: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 16px;
+  font-family: monospace;
+  font-size: 14px;
+}
+
+.tag-test .tag-test-row {
+  display: grid;
+  gap: 4px;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.tag-test .tag-test-row:last-child {
+  border-bottom: 0;
+}
+
+.tag-test .tag-test-label {
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: #666;
+}
+
+.tag-test .tag-test-value {
+  overflow-wrap: anywhere;
+}
+
+.tag-test .tag-test-value ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.tag-test .tag-test-empty::after {
+  content: attr(data-empty);
+  color: #999;
+  font-style: italic;
+}
+
+@media (width >= 600px) {
+  .tag-test .tag-test-row {
+    grid-template-columns: 180px 1fr;
+    align-items: baseline;
+    gap: 16px;
+  }
+}

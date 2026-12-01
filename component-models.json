@@ -214,5 +214,25 @@
         "valueType": "string"
       }
     ]
+  },
+  {
+    "id": "tag-test",
+    "fields": [
+      {
+        "component": "aem-tag",
+        "valueType": "string",
+        "name": "tag",
+        "label": "Tag (single)",
+        "description": "Pick any tag. The raw tag ID is shown on the page."
+      },
+      {
+        "component": "aem-tag",
+        "valueType": "string",
+        "name": "tags",
+        "label": "Tags (multiple)",
+        "description": "Pick any number of tags. The raw tag IDs are shown on the page.",
+        "multi": true
+      }
+    ]
   }
 ]
